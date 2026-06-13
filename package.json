@@ -1,0 +1,66 @@
+{
+  "name": "@fiscalo/node-sdk",
+  "version": "0.1.0",
+  "description": "Official Fiscalo Node.js and TypeScript SDK for the public Fiscalo API.",
+  "author": "Fiscalo <geral@fiscalo.pt> (https://www.fiscalo.pt)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "homepage": "https://docs.fiscalo.pt/integrations/node",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fiscalo-pt/node-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fiscalo-pt/node-sdk/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --sourcemap --clean",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "fiscalo",
+    "sdk",
+    "api",
+    "invoicing",
+    "portugal",
+    "typescript",
+    "javascript",
+    "node",
+    "ecommerce",
+    "saas"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.30.1",
+    "@types/node": "^24.0.10",
+    "eslint": "^9.30.1",
+    "globals": "^16.3.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.35.1",
+    "vitest": "^3.2.4"
+  }
+}
